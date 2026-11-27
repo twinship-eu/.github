@@ -209,7 +209,6 @@ More about the project: **[objectives](https://twin-ship.eu/objectives)** · **[
 
 - **Explore** [all our repositories](https://github.com/orgs/twinship-eu/repositories). Each repository's README explains what it does and how to get started.
 - **Report a bug or suggest an improvement** by opening an issue in the relevant repository.
-- **Contribute** by following our [contributing guidelines](https://github.com/twinship-eu/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/twinship-eu/.github/blob/main/CODE_OF_CONDUCT.md).
 - **Stay up to date** through our [news](https://twin-ship.eu/latest-news), [LinkedIn](https://www.linkedin.com/company/twinship/) and [YouTube](https://www.youtube.com/@TwinShipProject).
 - **Get in touch** at [info@twin-ship.eu](mailto:info@twin-ship.eu).
 

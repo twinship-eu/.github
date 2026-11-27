@@ -18,7 +18,6 @@ Closes #
 
 ## Checklist
 
-- [ ] I have read the [contributing guidelines](https://github.com/twinship-eu/.github/blob/main/CONTRIBUTING.md)
 - [ ] My changes follow the repository's style and the linters pass
 - [ ] I have added or updated tests where relevant
 - [ ] I have updated the documentation where relevant
