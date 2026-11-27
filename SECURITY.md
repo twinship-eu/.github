@@ -12,7 +12,7 @@ Unless a repository states otherwise, security fixes are applied to the latest c
 
 Instead, report them privately using one of these channels:
 
-1. **GitHub private vulnerability reporting (preferred).** Open the affected repository, go to the **Security** tab and click **Report a vulnerability**.
+1. **GitHub private vulnerability reporting (preferred).** Open the affected repository, go to the **Security** tab and click **Report a vulnerability**. If the repository does not offer this option, use email.
 2. **Email.** Write to [info@twin-ship.eu](mailto:info@twin-ship.eu) with the subject line `[SECURITY] <repository name>`.
 
 Please include as much of the following as you can:

@@ -17,7 +17,7 @@ Please search existing issues before opening a new one. If you have found a **se
 
 1. **Discuss first.** For anything beyond a small fix, open or comment on an issue so we can agree on the approach before you invest time.
 2. **Fork** the repository (external contributors) or **create a branch** (consortium members) from `main`. Use a descriptive branch name, such as `fix/shacl-shape-for-propeller` or `feat/weather-module`.
-3. **Follow the repository's conventions.** Each README explains how to set up the project, run the tests and run the linters or formatters (for example `uv run pytest` and `uv run ruff check .` for the Python projects).
+3. **Follow the repository's conventions.** See its README for how to set up and run the project. If the repository has tests, linters or formatters, run them before you open the pull request.
 4. **Keep changes focused.** One logical change per pull request makes review faster.
 5. **Write clear commit messages** in the imperative mood ("Add hull resistance property", not "Added…").
 6. **Open the pull request** against `main`, fill in the template, link the related issue (`Closes #123`) and make sure all checks pass.
